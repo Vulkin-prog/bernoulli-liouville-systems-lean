@@ -1,0 +1,70 @@
+version: v0.4
+project:
+  name: Bernoulli components and single-pair tests in logarithmic Liouville systems
+  description: Finite and infinite prediction, a square-summable information bound, least-word and entropy
+    invariance, recurrence under division, and a rectangle inequality for all spectral atoms.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.DS
+  - math.NT
+sources:
+- title: Bernoulli components and single-pair tests in logarithmic Liouville systems
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578887
+  type: paper
+  relationship: formalizes
+  location: Theorems 1.1 and 1.2 (parts), Proposition 3.1, Lemma 3.3, Proposition 4.1 and Theorem 6.1
+    (lower bound).
+  note: Partial. The intrinsic conditional law and the arithmetic inputs are separate hypotheses. The
+    full spectral equivalences and transfers to Liouville are outside the proof.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Give precise unconditional stationary results, keep track of all structural inputs
+      and quantify finite-past loss.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: Conditional expectations use actual probability spaces and martingale convergence. Finite words
+    are indexed by the right endpoint of the filter. The spectral bound is componentwise.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Right-permutative rules include nonlinear observations. Mass is computed by domination of all word
+    probabilities. Its ergodic interpretation uses explicit affine decomposition properties.
+  - The comparison with a raw finite past has a summable square bound. This does not assert a rate for
+    approximating infinite-past success.
+  - The application to logarithmic systems assumes the mixed-moment consequence of the intrinsic kernel
+    and its visibility in the past. Uniform prediction also needs entropy and division moments.
+  - The clock proof uses a covariance test and induction on the modulus. The new fractional recurrence
+    uses the actual absolute amplitudes and all reciprocal pair costs.
+  - The rectangle uses arbitrary finite row and column laws. Given a spectral representation it dominates
+    the sum of all squared atomic masses. No construction of the nilfactors or W-tricked transfer is
+    claimed.

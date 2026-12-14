@@ -1,0 +1,2756 @@
+{
+  "BernoulliComponents.Process": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "BernoulliComponents.Results.absolute_deficit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.accuracy_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.all_atoms": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.all_lengths": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.ambiguous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.atom_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.attainment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.bad_lengths": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.bayes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.boundary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.clock_independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.decision_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.distance_series": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.divergent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.energy_le_rectangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.entropy_observe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.exact_drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.fair_stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.four_corners": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.fractional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.gain_series": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.least_decreasing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.lift_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.log_majorant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.loss_decreases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.mass_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.mass_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.maximal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.one_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.output_stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.overlap_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.pair_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.patterns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.phase_test": {
+    "axioms": [],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.pinsker": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.predict_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.predicted_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.prediction_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.product_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.quantitative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.rarest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.rate_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.rate_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.raw_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.raw_future": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.residue_induction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.same_prediction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.sliding_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.spectral_rectangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.split_fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.statistic_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.strict_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.table_pinsker": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.unbounded_prime_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.uniform_prediction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.uniform_sliding": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Results.zero_discrepancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.Word": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "BernoulliComponents.absolute_deficit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Recurrence.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.absolute_martingale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/ConditionalGap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.accuracy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.accuracy_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.accuracy_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.actual_sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Product.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.admissible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.all_atoms": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.all_lengths": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Mass.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.ambiguous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Overlap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.atomRules": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.atom_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.attainment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bad_lengths": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bayes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Condition.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.below_tangent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bessel_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Clock.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.best": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.best_lipschitz": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.biases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.biases_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.biases_meas": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.bits_increase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bits_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bits_sandwich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.blockLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.block_merge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.boundary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.bounded_real": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Recurrence.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Domination.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.chooseSign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.clock_independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Residues.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.coarse_marginal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.cover_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.crossPhase": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.cross_term": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.cylinder_integral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.decision_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.decode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Words.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.distance_partial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.distance_series": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.distance_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Prediction.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.divergent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.divisionData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.drop_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.energy_le_rectangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rectangle.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.entropy_chord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Recurrence.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entropy_le_cross": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entropy_le_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entropy_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entropy_observe": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entropy_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.entry_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.exact_drop": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.extendSet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.fairMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.fair_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fair_restrict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fair_stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fibre_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Domination.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fibre_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Fibre.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.finite_conditional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Prediction.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.finite_projections": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fit_absolute": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fit_accuracy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fit_modulus": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Patterns.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fit_row_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/ConditionalGap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fitted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.fitted_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.flat_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.four_corners": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rectangle.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.fractional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Patterns.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.full_past": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.gain_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.gain_partial": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.gain_series": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.global_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Overlap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.hit_diagonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Variance.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.hit_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Variance.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.hit_orthogonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Variance.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.hit_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Variance.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.hit_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Variance.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.imageLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.image_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Fibre.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.image_covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Fibre.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.image_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.image_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.image_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Fibre.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.independent_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.joined": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.known_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.lagInputs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.lagSamples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.lastSign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.last_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Prediction.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.law_raw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.least": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.least_decreasing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.least_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.least_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.least_nonnegative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.lift_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Words.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.logGap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.log_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Pinsker.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.log_majorant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Pinsker.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.log_two_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.longer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Patterns.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.loss_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.loss_decreases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.marginal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.mass_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Mass.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.mass_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.maximal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.mean_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/ConditionalGap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.merge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.merge_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/ConditionalGap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.minorant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Domination.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.mix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.modulus": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.observed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "BernoulliComponents.observed_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.observed_measurable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Condition.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.one_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Uniform.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.one_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Product.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.optimal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.orthogonal_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Clock.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.output": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.output_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.output_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.output_stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.overlap_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Overlap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.pairRule": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.pair_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Product.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.pairs_insert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Patterns.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.parity": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.parity_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Words.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.past": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "BernoulliComponents.pastField": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "BernoulliComponents.past_filter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.past_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.past_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.patterns": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Patterns.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.peak_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.peak_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.peak_same": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.phase_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.phase_test": {
+    "axioms": [],
+    "file": "BernoulliComponents/Overlap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.pinsker": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Pinsker.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.pinsker_scalar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Pinsker.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.pm": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.predict_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Prediction.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.predicted_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Product.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.prediction_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Prediction.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.price_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Patterns.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.primeWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.probability_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Entropy.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.product_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Product.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.product_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Mass.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.pull_accuracy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.quantitative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Uniform.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.rarest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Mass.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.rate_invariant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.rate_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.rawBlock": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.rawLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.raw_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.raw_decode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.raw_future": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.raw_marginal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.raw_model": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.read_back": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Counts.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.realizes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.rectangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.rename_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Future.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.represents": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.represents_map": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Condition.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.residue_induction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Residues.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.response": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.restrict_left": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.rowDot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.rowMean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.row_condition": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Condition.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.row_distance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/ConditionalGap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.row_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Condition.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.row_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rectangle.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.row_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.row_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Condition.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.same_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/ConditionalGap.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.same_prediction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Prediction.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.sample": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.segment": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.shell_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.shell_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.sign_rule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Decision.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.signal": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.signal_law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.signal_word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Paths.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.signs_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.signs_int": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Kernel.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.sites": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.sliding": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.sliding_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Words.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.spectral": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.spectral_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Spectrum.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.spectral_rectangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rectangle.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.splitAt": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.splitMoment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.split_fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Bernoulli.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.start": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.stationary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.statistic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.statistic_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Counts.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.statistic_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Counts.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.statistic_variance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Counts.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.strict_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Uniform.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.subadditive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.success": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.sum_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.table_pinsker": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.unbounded_prime_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.uniformFibres": {
+    "axioms": [],
+    "file": "BernoulliComponents/BasisData.lean",
+    "kind": "def"
+  },
+  "BernoulliComponents.uniform_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Uniform.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.uniform_prediction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/SingleLag.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.uniform_sliding": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Words.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Summation.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.variance_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rectangle.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.weighted_visits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Recurrence.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.window_consistency": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Stationary.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.word_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Words.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.word_entropy_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Rate.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.zero_discrepancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Clock.lean",
+    "kind": "theorem"
+  },
+  "BernoulliComponents.zero_row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "BernoulliComponents/Coarse.lean",
+    "kind": "theorem"
+  }
+}

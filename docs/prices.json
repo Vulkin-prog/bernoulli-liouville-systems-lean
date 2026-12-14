@@ -1,0 +1,132 @@
+{
+  "first_entry_limit": 20000,
+  "max_sites": 12,
+  "results": {
+    "2": {
+      "price": 1,
+      "sites": [
+        0,
+        1
+      ],
+      "reciprocal": [
+        1
+      ],
+      "modulus": 1,
+      "minimal_price": true
+    },
+    "3": {
+      "price": 5,
+      "sites": [
+        0,
+        1,
+        2
+      ],
+      "reciprocal": [
+        1,
+        2
+      ],
+      "modulus": 2,
+      "minimal_price": true
+    },
+    "4": {
+      "price": 31,
+      "sites": [
+        0,
+        3,
+        4,
+        6
+      ],
+      "reciprocal": [
+        2,
+        3,
+        4
+      ],
+      "modulus": 12,
+      "minimal_price": true
+    },
+    "5": {
+      "price": 221,
+      "sites": [
+        0,
+        6,
+        8,
+        9,
+        12
+      ],
+      "reciprocal": [
+        6,
+        8,
+        9,
+        12
+      ],
+      "modulus": 72,
+      "minimal_price": true
+    },
+    "6": {
+      "price": 4253,
+      "sites": [
+        0,
+        60,
+        72,
+        75,
+        80,
+        90
+      ],
+      "reciprocal": [
+        40,
+        45,
+        48,
+        50,
+        60
+      ],
+      "modulus": 3600,
+      "minimal_price": true
+    },
+    "7": {
+      "price": 129413,
+      "sites": [
+        0,
+        6930,
+        7392,
+        7425,
+        7560,
+        7700,
+        7920
+      ],
+      "reciprocal": [
+        210,
+        216,
+        220,
+        224,
+        225,
+        240
+      ],
+      "modulus": 1663200,
+      "minimal_price": true
+    },
+    "8": {
+      "price": 55144081,
+      "sites": [
+        0,
+        1513512,
+        1528800,
+        1541540,
+        1544400,
+        1547910,
+        1552320,
+        1576575
+      ],
+      "reciprocal": [
+        19008,
+        19305,
+        19360,
+        19404,
+        19440,
+        19602,
+        19800
+      ],
+      "modulus": 29967537600,
+      "minimal_price": false
+    }
+  }
+}

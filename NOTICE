@@ -1,0 +1,8 @@
+Bernoulli components and single-pair tests in logarithmic Liouville systems
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24578887
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+The software in this repository is distributed under Apache-2.0.

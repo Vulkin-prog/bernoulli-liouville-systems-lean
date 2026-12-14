@@ -1,0 +1,119 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3189\nchecked 72518 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 72521 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 72521 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 1.7s (index 0.0s), check 17.0s\ncon-leche: stats: check pool: 17.091s wall, 5 workers, 72521 records, busy 85.240s (99.7%); tail 0.031s after the last start, 5 busy then, 0.073s worker-time in it (46.3%)\ncon-leche: stats: peak RSS 0.69 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["BernoulliComponents.Results.sliding_product",
+    "BernoulliComponents.Results.uniform_sliding",
+    "BernoulliComponents.Results.lift_count",
+    "BernoulliComponents.Results.output_stationary",
+    "BernoulliComponents.Results.least_decreasing",
+    "BernoulliComponents.Results.mass_limit",
+    "BernoulliComponents.Results.maximal",
+    "BernoulliComponents.Results.statistic_variance",
+    "BernoulliComponents.Results.rarest",
+    "BernoulliComponents.Results.all_lengths",
+    "BernoulliComponents.Results.mass_invariant",
+    "BernoulliComponents.Results.product_mass",
+    "BernoulliComponents.Results.fair_stationary",
+    "BernoulliComponents.Results.split_fair",
+    "BernoulliComponents.Results.atom_mass",
+    "BernoulliComponents.Results.entropy_observe",
+    "BernoulliComponents.Results.boundary",
+    "BernoulliComponents.Results.rate_limit",
+    "BernoulliComponents.Results.rate_invariant",
+    "BernoulliComponents.Results.log_majorant",
+    "BernoulliComponents.Results.pinsker",
+    "BernoulliComponents.Results.table_pinsker",
+    "BernoulliComponents.Results.attainment",
+    "BernoulliComponents.Results.decision_order",
+    "BernoulliComponents.Results.accuracy_cost",
+    "BernoulliComponents.Results.exact_drop",
+    "BernoulliComponents.Results.loss_decreases",
+    "BernoulliComponents.Results.distance_series",
+    "BernoulliComponents.Results.gain_series",
+    "BernoulliComponents.Results.bad_lengths",
+    "BernoulliComponents.Results.transfer",
+    "BernoulliComponents.Results.bayes",
+    "BernoulliComponents.Results.same_prediction",
+    "BernoulliComponents.Results.prediction_limit",
+    "BernoulliComponents.Results.predict_sign",
+    "BernoulliComponents.Results.raw_future",
+    "BernoulliComponents.Results.raw_cut",
+    "BernoulliComponents.Results.predicted_product",
+    "BernoulliComponents.Results.product_limit",
+    "BernoulliComponents.Results.one_step",
+    "BernoulliComponents.Results.pair_limit",
+    "BernoulliComponents.Results.divergent",
+    "BernoulliComponents.Results.unbounded_prime_mass",
+    "BernoulliComponents.Results.zero_discrepancy",
+    "BernoulliComponents.Results.residue_induction",
+    "BernoulliComponents.Results.clock_independent",
+    "BernoulliComponents.Results.patterns",
+    "BernoulliComponents.Results.fractional",
+    "BernoulliComponents.Results.absolute_deficit",
+    "BernoulliComponents.Results.quantitative",
+    "BernoulliComponents.Results.strict_bound",
+    "BernoulliComponents.Results.uniform_prediction",
+    "BernoulliComponents.Results.all_atoms",
+    "BernoulliComponents.Results.four_corners",
+    "BernoulliComponents.Results.energy_le_rectangle",
+    "BernoulliComponents.Results.spectral_rectangle",
+    "BernoulliComponents.Results.phase_test",
+    "BernoulliComponents.Results.ambiguous",
+    "BernoulliComponents.Results.overlap_cost"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [7854/7922] Built BernoulliComponents.BasisData (1.9s)\n✔ [7856/7922] Built BernoulliComponents.Fibre (1.7s)\n✔ [7858/7922] Built BernoulliComponents.Harmonic (1.8s)\n✔ [7860/7922] Built BernoulliComponents.Domination (1.7s)\n✔ [7862/7922] Built BernoulliComponents.Clock (1.6s)\n✔ [7864/7922] Built BernoulliComponents.Words (1.5s)\n✔ [7866/7922] Built BernoulliComponents.Residues (1.4s)\n✔ [7868/7922] Built BernoulliComponents.Stationary (1.6s)\n✔ [7870/7922] Built BernoulliComponents.Patterns (1.8s)\n✔ [7872/7922] Built BernoulliComponents.Variance (2.0s)\n✔ [7874/7922] Built BernoulliComponents.Counts (1.8s)\n✔ [7876/7922] Built BernoulliComponents.Mass (1.6s)\n✔ [7878/7922] Built BernoulliComponents.Entropy (1.3s)\n✔ [7880/7922] Built BernoulliComponents.Rate (1.5s)\n✔ [7882/7922] Built BernoulliComponents.Bernoulli (1.7s)\n✔ [7884/7922] Built BernoulliComponents.Pinsker (1.5s)\n✔ [7886/7922] Built BernoulliComponents.Coarse (1.7s)\n✔ [7888/7922] Built BernoulliComponents.Decision (1.0s)\n✔ [7890/7922] Built BernoulliComponents.Future (1.5s)\n✔ [7892/7922] Built BernoulliComponents.Summation (1.2s)\n✔ [7894/7922] Built BernoulliComponents.Condition (1.5s)\n✔ [7896/7922] Built BernoulliComponents.ConditionalGap (1.7s)\n✔ [7898/7922] Built BernoulliComponents.Paths (1.3s)\n✔ [7900/7922] Built BernoulliComponents.Prediction (1.4s)\n✔ [7902/7922] Built BernoulliComponents.Kernel (1.3s)\n✔ [7904/7922] Built BernoulliComponents.Product (1.7s)\n✔ [7906/7922] Built BernoulliComponents.Overlap (1.8s)\n✔ [7908/7922] Built BernoulliComponents.Recurrence (1.9s)\n✔ [7910/7922] Built BernoulliComponents.Spectrum (1.8s)\n✔ [7912/7922] Built BernoulliComponents.Uniform (1.8s)\n✔ [7914/7922] Built BernoulliComponents.Rectangle (1.9s)\n✔ [7916/7922] Built BernoulliComponents.SingleLag (1.4s)\n✔ [7918/7922] Built BernoulliComponents (1.1s)\n✔ [7920/7922] Built Solution (2.1s)\nBuild completed successfully (7922 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [7853/7855] Built Challenge (2.0s)\nwarning: Challenge.lean:345:8: declaration uses `sorry`\nwarning: Challenge.lean:351:8: declaration uses `sorry`\nwarning: Challenge.lean:355:8: declaration uses `sorry`\nwarning: Challenge.lean:359:8: declaration uses `sorry`\nwarning: Challenge.lean:363:8: declaration uses `sorry`\nwarning: Challenge.lean:366:8: declaration uses `sorry`\nwarning: Challenge.lean:369:8: declaration uses `sorry`\nwarning: Challenge.lean:373:8: declaration uses `sorry`\nwarning: Challenge.lean:378:8: declaration uses `sorry`\nwarning: Challenge.lean:384:8: declaration uses `sorry`\nwarning: Challenge.lean:388:8: declaration uses `sorry`\nwarning: Challenge.lean:393:8: declaration uses `sorry`\nwarning: Challenge.lean:397:8: declaration uses `sorry`\nwarning: Challenge.lean:400:8: declaration uses `sorry`\nwarning: Challenge.lean:405:8: declaration uses `sorry`\nwarning: Challenge.lean:409:8: declaration uses `sorry`\nwarning: Challenge.lean:413:8: declaration uses `sorry`\nwarning: Challenge.lean:417:8: declaration uses `sorry`\nwarning: Challenge.lean:422:8: declaration uses `sorry`\nwarning: Challenge.lean:426:8: declaration uses `sorry`\nwarning: Challenge.lean:430:8: declaration uses `sorry`\nwarning: Challenge.lean:435:8: declaration uses `sorry`\nwarning: Challenge.lean:439:8: declaration uses `sorry`\nwarning: Challenge.lean:443:8: declaration uses `sorry`\nwarning: Challenge.lean:447:8: declaration uses `sorry`\nwarning: Challenge.lean:451:8: declaration uses `sorry`\nwarning: Challenge.lean:455:8: declaration uses `sorry`\nwarning: Challenge.lean:460:8: declaration uses `sorry`\nwarning: Challenge.lean:466:8: declaration uses `sorry`\nwarning: Challenge.lean:472:8: declaration uses `sorry`\nwarning: Challenge.lean:477:8: declaration uses `sorry`\nwarning: Challenge.lean:482:8: declaration uses `sorry`\nwarning: Challenge.lean:489:8: declaration uses `sorry`\nwarning: Challenge.lean:495:8: declaration uses `sorry`\nwarning: Challenge.lean:501:8: declaration uses `sorry`\nwarning: Challenge.lean:507:8: declaration uses `sorry`\nwarning: Challenge.lean:513:8: declaration uses `sorry`\nwarning: Challenge.lean:517:8: declaration uses `sorry`\nwarning: Challenge.lean:524:8: declaration uses `sorry`\nwarning: Challenge.lean:530:8: declaration uses `sorry`\nwarning: Challenge.lean:536:8: declaration uses `sorry`\nwarning: Challenge.lean:543:8: declaration uses `sorry`\nwarning: Challenge.lean:547:8: declaration uses `sorry`\nwarning: Challenge.lean:552:8: declaration uses `sorry`\nwarning: Challenge.lean:562:8: declaration uses `sorry`\nwarning: Challenge.lean:572:8: declaration uses `sorry`\nwarning: Challenge.lean:584:8: declaration uses `sorry`\nwarning: Challenge.lean:588:8: declaration uses `sorry`\nwarning: Challenge.lean:592:8: declaration uses `sorry`\nwarning: Challenge.lean:597:8: declaration uses `sorry`\nwarning: Challenge.lean:602:8: declaration uses `sorry`\nwarning: Challenge.lean:609:8: declaration uses `sorry`\nwarning: Challenge.lean:616:8: declaration uses `sorry`\nwarning: Challenge.lean:620:8: declaration uses `sorry`\nwarning: Challenge.lean:626:8: declaration uses `sorry`\nwarning: Challenge.lean:633:8: declaration uses `sorry`\nwarning: Challenge.lean:641:8: declaration uses `sorry`\nwarning: Challenge.lean:649:8: declaration uses `sorry`\nwarning: Challenge.lean:657:8: declaration uses `sorry`\nBuild completed successfully (7855 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}
