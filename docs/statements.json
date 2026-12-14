@@ -1,0 +1,209 @@
+[
+  {
+    "env": "theorem",
+    "source": "bernoulli-components.tex",
+    "start": 47,
+    "end": 57,
+    "labels": [
+      "single",
+      "pairvalue"
+    ],
+    "caption": "Prediction at one lag",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "54772fef252b9c55c0d8af20edc92fd917138b8fd1aa0cad198d6e2bda6845cc"
+  },
+  {
+    "env": "theorem",
+    "source": "bernoulli-components.tex",
+    "start": 61,
+    "end": 68,
+    "labels": [
+      "atomic",
+      "mass"
+    ],
+    "caption": "Mass of the Bernoulli component",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 2,
+    "number": "Theorem 1.2",
+    "sha256": "07204a8b3d4580e387272059a472875311c42f41a5dcbb3a5dc71359f99d1f02"
+  },
+  {
+    "env": "theorem",
+    "source": "bernoulli-components.tex",
+    "start": 83,
+    "end": 96,
+    "labels": [
+      "kernel",
+      "kernel-eq",
+      "pinsker"
+    ],
+    "caption": "Intrinsic conditional sign law",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 3,
+    "number": "Theorem 2.1",
+    "sha256": "9fc1991b466e432b447aa9bb92ac47332d567325a311ac0defcba55fde70c0eb"
+  },
+  {
+    "env": "proposition",
+    "source": "bernoulli-components.tex",
+    "start": 135,
+    "end": 137,
+    "labels": [
+      "finite"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 5,
+    "number": "Proposition 2.2",
+    "sha256": "55ca897680ea9c3195dbe2fb67b6ab98f86e00b65f950386a717487924a700aa"
+  },
+  {
+    "env": "lemma",
+    "source": "bernoulli-components.tex",
+    "start": 148,
+    "end": 158,
+    "labels": [
+      "vertical-cancellation",
+      "vertical-action"
+    ],
+    "caption": "Vertical cancellation with a prescribed step class",
+    "refs": [
+      "restricted-progression"
+    ],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 5,
+    "number": "Lemma 2.3",
+    "sha256": "4c1e5f2d59dbfa6a7a48b9058c864a3b27fd82737e6494170374ae999de1e548"
+  },
+  {
+    "env": "proposition",
+    "source": "bernoulli-components.tex",
+    "start": 202,
+    "end": 215,
+    "labels": [
+      "filter",
+      "filter-eq"
+    ],
+    "caption": "Prediction of a finite product",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 7,
+    "number": "Proposition 3.1",
+    "sha256": "cace00e15a1af9fea8316bf6c4ce6c8e25157def3b6a7f2e39af7b7f8d8f6e4a"
+  },
+  {
+    "env": "lemma",
+    "source": "bernoulli-components.tex",
+    "start": 267,
+    "end": 272,
+    "labels": [
+      "recur",
+      "uniform"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 9,
+    "number": "Lemma 3.3",
+    "sha256": "aebfe20f3735493ec57264ddf24b11a01514688fa384ec786a099e9b1b8e2119"
+  },
+  {
+    "env": "proposition",
+    "source": "bernoulli-components.tex",
+    "start": 303,
+    "end": 305,
+    "labels": [
+      "words"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 10,
+    "number": "Proposition 4.1",
+    "sha256": "f83d591c1a0efa86057385355580b5965169107e48e105ef8c2d461e1bf23488"
+  },
+  {
+    "env": "theorem",
+    "source": "bernoulli-components.tex",
+    "start": 338,
+    "end": 349,
+    "labels": [
+      "quart",
+      "quartamp",
+      "discrete"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 11,
+    "number": "Theorem 5.1",
+    "sha256": "13e5e3eafc92ac784ef31a7bc793e5c9452b45393b9c0dd298c76b617ab31136"
+  },
+  {
+    "env": "lemma",
+    "source": "bernoulli-components.tex",
+    "start": 376,
+    "end": 383,
+    "labels": [
+      "maxatom"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 13,
+    "number": "Lemma 5.2",
+    "sha256": "3b22073e1b5213939f9d921b11f95e07c48a08b220d5073df023480bdfaf5437"
+  },
+  {
+    "env": "lemma",
+    "source": "bernoulli-components.tex",
+    "start": 400,
+    "end": 414,
+    "labels": [
+      "pair-projection",
+      "progression-pair-identity"
+    ],
+    "caption": "Discrete projection of a pair on progression space",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 13,
+    "number": "Lemma 5.3",
+    "sha256": "11d07878736e47672c3859b70e2b7df3b3225b874e105bd6ac0973a2c900ecf6"
+  },
+  {
+    "env": "theorem",
+    "source": "bernoulli-components.tex",
+    "start": 477,
+    "end": 485,
+    "labels": [
+      "rect"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 16,
+    "number": "Theorem 6.1",
+    "sha256": "a963c5ba6b0a98b7054b3febb035bb4ef2e021013498edba115a71ff71b10065"
+  },
+  {
+    "env": "proposition",
+    "source": "bernoulli-components.tex",
+    "start": 531,
+    "end": 541,
+    "labels": [
+      "sector"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+    "page": 17,
+    "number": "Proposition 6.2",
+    "sha256": "2d45d345c23e85564d34c10f059167332c96e4e828ca0ac45f9f8b6748fd0058"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "id": 24578887,
+  "title": "Bernoulli components and single-pair tests in logarithmic Liouville systems",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578887",
+  "conceptdoi": "10.5281/zenodo.24578886",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Bernoulli_Components_and_Single_Pair_Tests_sources.zip",
+      "url": "https://zenodo.org/api/records/24578887/files/Bernoulli_Components_and_Single_Pair_Tests_sources.zip/content",
+      "size": 39780,
+      "checksum": "md5:b6aaa4e3af8c6cad6f0c889e76c3d3e2",
+      "sha256": "d283d23292cba5bdd705355068504bbb8a29c02c608939028d5f20e7c6db6dc4"
+    },
+    {
+      "filename": "Bernoulli_Components_and_Single_Pair_Tests.pdf",
+      "url": "https://zenodo.org/api/records/24578887/files/Bernoulli_Components_and_Single_Pair_Tests.pdf/content",
+      "size": 495694,
+      "checksum": "md5:de5c9eaf370ead3fd25bb6ee1945e328",
+      "sha256": "068c84ede25f0356f29f49cf6bbdfb3927c19e02e72cec3329019ca57bd7917b"
+    }
+  ]
+}
